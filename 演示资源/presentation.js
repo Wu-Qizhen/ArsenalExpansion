@@ -113,6 +113,11 @@ if (type === 'detail' && ['1.1', '1.2.1', '1.2.2'].includes(slides[at][6])) {
  if (list) {
   list.classList.add('list-awaiting');
   list.inert = true;
+  const preview = document.createElement('div');
+  preview.className = 'list-preview';
+  preview.setAttribute('aria-hidden', 'true');
+  preview.innerHTML = '<span>?</span>';
+  list.before(preview);
   Array.from(list.children).forEach((item, index) => {
    item.style.animationDelay = (230 * index) + 'ms';
   });
