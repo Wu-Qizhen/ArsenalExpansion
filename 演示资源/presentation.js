@@ -70,7 +70,7 @@ const story = [
  { speaker: '师兄', line: '我当年也是这么过来的。', action: '问：师兄，你当年怎么弄的？', scene: 'hall' },
  { place: '师兄想了半天。', speaker: '师兄', line: '……', scene: 'thinking', autoAfter: 1600 },
  { speaker: '师兄', line: '我当年也是问师兄的。', action: '接过师兄递来的装备库', scene: 'answer' },
- { place: '装备已获得', speaker: '神级装备库', line: '第一章任务：找到广工的常用入口。', action: '开始第一章', scene: 'loot' }
+ { place: '装备正在加载', speaker: '神级装备库', line: '第一章任务：找到广工的常用入口。', action: '开始第一章', scene: 'loot' }
 ];
 let cancelFilm = null;
 function closeFilm() {

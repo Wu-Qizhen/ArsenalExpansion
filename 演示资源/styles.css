@@ -102,3 +102,5 @@ main.story-stage {display:block;padding:clamp(12px,2.2vw,32px) 0}
 .film-mark i {background:var(--hot);box-shadow:0 0 26px #ff633766}
 .loot.received .story-prop {animation:none}
 .loot.film-dock .story-prop {visibility:hidden}
+.film-mark {visibility:hidden}
+.film-focus-ring {position:absolute;left:50%;top:44%;width:min(38vw,44vh);aspect-ratio:1;border:1px solid #ff9768;box-shadow:0 0 25px #ff623732,inset 0 0 25px #ff623732;border-radius:50%;pointer-events:none}
