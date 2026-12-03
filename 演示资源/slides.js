@@ -764,7 +764,7 @@ const slides=[
   "本来是来写代码的，怎么开始养鱼了",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/xue-ding-e/DSH-Next\">DSH Next</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/deepseek-ai/deepseek-harness\">DeepSeek Harness</a> </div><p>从同一项编码任务出发，试试不同的智能体工作环境</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/xue-ding-e/DSH-Next\">DSH Next</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/deepseek-ai/deepseek-harness\">DeepSeek Harness</a> </div><p>是鲸鲸呀～圆滚滚的，好可爱！</p>",
   "6.1.4"
  ],
  [
@@ -845,7 +845,7 @@ const slides=[
   "我的外接大脑能力又提升了",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/ConardLi/garden-skills\">Garden Skills</a></div><p>把常用的工作方法整理成可以重复调用的技能</p>",
+  "<div class=\"product\">Agent Skills</div><ul><li><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/ConardLi/garden-skills\">Garden Skills</a> · 常用工作流的社区技能合集</li><li><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.skills.sh/\">Skills.sh</a> · 按主题或热度找技能</li><li><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/openai/skills\">OpenAI Skills</a> · 找适合 Codex 的技能</li><li><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/anthropics/skills\">Anthropic Skills</a> · 参考前端设计、文档和表格技能</li></ul>",
   "6.4.3"
  ]
 ],

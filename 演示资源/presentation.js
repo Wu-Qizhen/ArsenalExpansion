@@ -31,6 +31,7 @@ function chapterCut(chapter){
  if (chapter === '工具 / 平台篇') powerOnWorkbench(panel);
  if (chapter === '插件篇') connectPlugin(panel);
  if (chapter === '网站篇') openWebChapter(panel);
+ if (chapter === 'AI 篇') openAIChapter(panel);
  document.body.append(panel);
  if (panel.classList.contains('chapter-hold')) { panel.onclick = advance; return; }
  panel.addEventListener('animationend',e=>{if(e.target===panel)panel.remove()});
@@ -136,7 +137,10 @@ function drawStory() {
 }
 function draw(showAll = false){clearTimeout(storyTimer);cancelAnimationFrame(frame);const [chapter,en,title,lead,type,rows]=slides[at];const cover=type==='case',quote=type==='quote';
 const main=document.querySelector('main');
-if (quote) { drawStory(); } else {
+main.querySelectorAll('video').forEach(video => video.pause());
+if (quote) { drawStory(); } else if(slides[at][6]==='6.1.1'){
+ mountComputerUse(main,rows);
+} else {
 main.className=cover?'cover-stage':type;
 $('copy').innerHTML='<div class="eyebrow">'+chapter+' &nbsp;/&nbsp; '+en+'</div><h1 class="'+(at===0?'cover':'')+'">'+title+'</h1><p class="lead">'+lead+'</p>'+(cover?'<div class="actions"><button class="primary" id="action">'+(at===0?'打开装备箱':'翻阅完整装备库')+'<b>↗</b></button></div>':'');
 if($('action'))$('action').onclick=at===slides.length-1?library:advance;
@@ -200,7 +204,7 @@ function index(){$('panelBody').className='drawerbody toc';$('panelBody').replac
 async function fullscreen(){try{document.fullscreenElement?await document.exitFullscreen():await document.documentElement.requestFullscreen()}catch{alert('请使用浏览器的全屏命令（F11）。')}}
 slides.forEach((s,i)=>{if(i&&s[0]===slides[i-1][0])return;const b=document.createElement('button');b.dataset.start=i;b.title=pad(i+1)+' · '+s[0];b.setAttribute('aria-label',b.title);b.onclick=()=>go(i);$('tracks').append(b)});
 $('prev').onclick=retreat;$('next').onclick=advance;$('full').onclick=fullscreen;$('index').onclick=index;$('lib').onclick=library;$('close').onclick=()=>$('panel').close();$('panel').onclick=e=>{if(e.target===$('panel')){const r=$('panel').getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)$('panel').close()}};
-document.addEventListener('keydown',e=>{if($('panel').open||e.ctrlKey||e.altKey||e.metaKey)return;const fn={ArrowRight:advance,ArrowDown:advance,PageDown:advance,Enter:(slides[at][4]==='quote'&&document.activeElement.tagName!=='BUTTON'?advance:null),' ':advance,ArrowLeft:retreat,ArrowUp:retreat,PageUp:retreat,Home:()=>go(0),End:()=>go(slides.length-1),f:fullscreen,m:index,l:library}[e.key];if(fn){if(e.key===' '&&document.activeElement.tagName==='BUTTON'&&document.activeElement!==$('action'))return;e.preventDefault();fn()}});
+document.addEventListener('keydown',e=>{if(e.target.matches?.('input[type=range]'))return;if($('panel').open||e.ctrlKey||e.altKey||e.metaKey)return;const fn={ArrowRight:advance,ArrowDown:advance,PageDown:advance,Enter:(slides[at][4]==='quote'&&document.activeElement.tagName!=='BUTTON'?advance:null),' ':advance,ArrowLeft:retreat,ArrowUp:retreat,PageUp:retreat,Home:()=>go(0),End:()=>go(slides.length-1),f:fullscreen,m:index,l:library}[e.key];if(fn){if(e.key===' '&&document.activeElement.tagName==='BUTTON'&&document.activeElement!==$('action'))return;e.preventDefault();fn()}});
 const firstSlide=(parseInt(location.hash.slice(1),10)||1)-1;
 const intro=$('intro');
 if(firstSlide!==0 || reducedMotion.matches){

@@ -259,3 +259,37 @@ main:has(.serial-tools) :is(#copy,.contentbox){text-shadow:0 2px 10px #080908}
 .web-cut.leaving .web-heading {transition:opacity .35s ease,transform .65s ease;opacity:0;transform:translateX(-4vw);animation:none}
 @keyframes web-caption {from{clip-path:inset(0 100% 0 0);transform:translateY(14px)}to{clip-path:inset(0);transform:none}}
 @media(orientation:portrait){.web-heading{top:13%}}
+#cut.ai-cut{display:block;pointer-events:auto;cursor:pointer;animation:none;background:radial-gradient(ellipse at 34% 51%,#34221d 0,transparent 52%),#101113}
+#cut.ai-cut::before{background:radial-gradient(#dbab8630 .8px,transparent 1px);background-size:20px 20px;mask-image:radial-gradient(ellipse,#000,transparent 80%)}
+.ai-cut canvas{position:absolute;inset:0;width:100%;height:100%}
+.ai-output{position:absolute;left:64%;top:50%;transform:translateY(-50%)}
+#cut.ai-cut small{display:block;animation:ai-type .45s 1.63s both}
+#cut.ai-cut b{display:flex;align-items:baseline;gap:.12em;font-size:clamp(54px,8.8vw,174px);line-height:1.17;animation:none}
+.ai-output b span{animation:ai-type .4s 1.83s both}
+.ai-output b span+span{animation-delay:2.12s}
+.ai-output b::after{content:"";width:.065em;height:.83em;background:var(--hot);animation:ai-type .4s 2.35s both}
+@keyframes ai-type{from{opacity:0;clip-path:inset(0 100% 0 0)}to{opacity:1;clip-path:inset(0)}}
+.ai-cut.leaving canvas{transform:translateX(-4%) scale(1.08);transition:transform .7s ease-in}
+.ai-cut.leaving .ai-output{transform:translate(4%,-50%);transition:transform .7s ease-in}
+@media(orientation:portrait){.ai-output{left:12%;top:70%}}
+
+main.computer-stage {display:flex;align-items:flex-end;position:relative;isolation:isolate;overflow:hidden;padding:0 4vw 6vh}
+.computer-stage .visual {position:absolute;inset:0;z-index:0;height:100%;max-height:none;pointer-events:none;animation:none}
+.computer-stage .visual video {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity .65s ease}
+.computer-stage video.cu-playing {opacity:1}
+.computer-stage .visual::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#101211e8,#101211bc 23%,#10121129 57%,transparent 75%),linear-gradient(0deg,#101211c9,transparent 40%)}
+.computer-stage #copy {position:relative;z-index:1;max-width:58%}
+.computer-stage h1 {font-size:clamp(36px,4.8vw,90px);line-height:1.16;color:#fffcf5}
+.cu-links {font-size:clamp(14px,1.2vw,21px);color:#e8e4da;margin:16px 0 0}
+.cu-links a {color:inherit;text-underline-offset:4px;text-decoration-color:#ff8056}
+@media(orientation:portrait){.computer-stage #copy{max-width:100%}.computer-stage .visual video{object-position:62% center}.computer-stage .visual::after{background:linear-gradient(0deg,#101211 3%,#101211cf 30%,transparent 67%)}}
+@media(prefers-reduced-motion:reduce){.computer-stage .visual video{transition:none}}
+
+.computer-stage .visual::before {
+ content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+ background:radial-gradient(ellipse 54% 91% at 7% 8%,rgba(7,9,9,.97) 0%,rgba(7,9,9,.87) 36%,transparent 82%);
+}
+.computer-stage .visual video[src$="212342-left.mp4"] {
+ object-fit:contain;object-position:right center;background:#101211;
+}
+@media(orientation:portrait){.computer-stage .visual video[src$="212342-left.mp4"]{object-position:center;transform-origin:center}}
