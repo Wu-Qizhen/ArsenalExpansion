@@ -5,12 +5,29 @@ const $=id=>document.getElementById(id), pad=n=>String(n).padStart(2,'0');
 let at=0,storyStep=0,frame=0;
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
 let openingAt=null, openingTimer;
+function powerOnWorkbench(panel) {
+ panel.className = 'workbench-cut';
+ const traces = [];
+ for (let i = 0; i < 12; i++) {
+  const y = 18 + i * 56;
+  const pin = 283 + i * 12;
+  const elbow = 190 + (i % 4) * 42;
+  const turn = elbow + Math.abs(pin - y);
+  const path = 'M -24 '+y+' H '+elbow+' L '+turn+' '+pin+' H 592';
+  traces.push('<g style="--delay:'+((i % 4)*72)+'ms"><path class="rail" d="'+path+'"/><path class="charge" pathLength="1" d="'+path+'"/><circle cx="592" cy="'+pin+'" r="3"/></g>');
+ }
+ const bank = traces.join('');
+ panel.innerHTML = '<svg viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g>'+bank+'</g><g transform="translate(1440 0) scale(-1 1)">'+bank+'</g><g class="processor"><rect x="600" y="239" width="240" height="242" rx="18"/><rect x="613" y="252" width="214" height="216" rx="11"/><text x="720" y="386" text-anchor="middle">03</text></g></svg><div class="bench-title"><small>第三章 &nbsp; / &nbsp; WORKBENCH</small><b>工具 / 平台篇</b></div>';
+}
 function chapterCut(chapter){
  const panel=document.createElement('div');
  panel.id='cut';panel.setAttribute('aria-hidden','true');
  const number=[...new Set(slides.map(s=>s[0]))].indexOf(chapter);
  panel.innerHTML='<small>FIELD KIT &nbsp; / &nbsp; '+pad(number)+'</small><b>'+chapter+'</b><i>'+pad(number)+'</i>';
- document.body.append(panel);panel.addEventListener('animationend',e=>{if(e.target===panel)panel.remove()});
+ if (chapter === '工具 / 平台篇') powerOnWorkbench(panel);
+ document.body.append(panel);
+ if (panel.classList.contains('workbench-cut')) { panel.onclick = advance; return; }
+ panel.addEventListener('animationend',e=>{if(e.target===panel)panel.remove()});
 }
 function go(i, showAll = false){
  closeFilm();
@@ -39,6 +56,17 @@ function startListReveal() {
 }
 document.querySelector('main').addEventListener('click', startListReveal);
 function advance(){
+ const transition = document.querySelector('.workbench-cut');
+ if (transition) {
+  if (!transition.classList.contains('leaving')) {
+   transition.classList.add('leaving');
+   const fade = transition.animate([{opacity: 1}, {opacity: 0}], {
+    duration: 720, easing: 'ease-in-out', fill: 'forwards'
+   });
+   fade.onfinish = () => transition.remove();
+  }
+  return;
+ }
  if (startListReveal()) return;
  if (cancelFilm) return;
  if(openingAt!==null)return;

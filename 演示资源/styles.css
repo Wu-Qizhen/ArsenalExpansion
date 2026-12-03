@@ -128,3 +128,21 @@ body:has(.screenshot-viewer[open]) {overflow:hidden}
 }
 .grade-gallery > a:only-child {grid-column:1/-1;justify-self:start;width:min(100%,680px)}
 .grade-gallery > a:only-child img {height:auto;max-height:38vh}
+#cut.workbench-cut {
+ display:grid;place-items:center;padding:0;background:#101312;
+ pointer-events:auto;cursor:pointer;animation:bench-curtain .38s both;
+}
+#cut.workbench-cut::before {background:radial-gradient(ellipse at center,#5b32204a,transparent 55%),radial-gradient(#69736955 1px,transparent 1px);background-size:auto,22px 22px}
+.workbench-cut svg {position:absolute;inset:0;width:100%;height:100%;fill:none;animation:bench-camera 3.8s both}
+.workbench-cut path {stroke-linejoin:round;stroke-linecap:round}
+.workbench-cut .rail {stroke:#485249;stroke-width:1.5}
+.workbench-cut .charge {stroke:#ff8b55;stroke-width:3;stroke-dasharray:1;animation:bench-current .88s var(--delay) cubic-bezier(.52,0,.22,1) both}
+.workbench-cut circle {fill:#ffb283}
+.workbench-cut .processor rect {fill:#1a211e;stroke:#8f745a;stroke-width:2}
+.workbench-cut .processor text {font:800 88px var(--mono);fill:#ff8353}
+.workbench-cut .bench-title {display:grid;gap:.6rem;text-align:center;position:relative;animation:bench-focus .66s 1.42s cubic-bezier(.15,.85,.22,1) both}
+#cut.workbench-cut b {animation:none;font-size:clamp(48px,9vw,165px);line-height:1.16}
+@keyframes bench-current {from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes bench-camera {0%{transform:scale(1.08);opacity:.7}32%{transform:scale(1);opacity:1}57%,100%{transform:scale(2.8);opacity:.12}}
+@keyframes bench-focus {from{opacity:0;transform:translateY(.7em) scale(.93);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+@keyframes bench-curtain {0%{clip-path:inset(47% 0)}100%{clip-path:inset(0)}}
