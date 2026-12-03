@@ -525,12 +525,39 @@ const slides=[
   "3.4.4"
  ],
  [
+ "工具 / 平台篇",
+ "3.5 / 学习",
+ "用了都说好",
+ "",
+ "detail",
+ "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/GDUTMeow/gdut-course-grabber\">GDUT 抢课助手</a></div>",
+ "3.5.1"
+],
+ [
+ "工具 / 平台篇",
+ "3.5 / 学习",
+ "挂课有风险，偷懒需谨慎",
+ "",
+ "detail",
+ "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://docs.ocsjs.com\">OCS 网课助手</a></div>",
+ "3.5.2"
+],
+ [
+ "工具 / 平台篇",
+ "3.5 / 学习",
+ "巧斗智慧树",
+ "",
+ "detail",
+ "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/CXRunfree/Autovisor\">Autovisor</a></div><ul>\n<li>自动挂课、自动答题</li>\n<li>刷时长</li>\n</ul>",
+ "3.5.3"
+],
+ [
   "插件篇",
   "4.1 / JetBrains IDE",
   "JetBrains IDE",
   "",
   "group",
-  "<div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/18824-codeglance-pro\">CodeGlance Pro</a></strong><div>代码太长？缩小了看</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/10080-rainbow-brackets\">Rainbow Brackets</a></strong><div>搁这俄罗斯套娃呢</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/9792-key-promoter-x\">Key Promoter X</a></strong><div>点我干嘛？按快捷键啊</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.jetbrains.com/guide/java/tips/presentation-assistant\">Presentation Assistant</a></strong><div>怎么让台下看见我按了啥</div><p>Presentation Assistant 会把刚按的快捷键显示在屏幕上，录教程也好用</p></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/8579-translation\">Translation</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/hiroaki404/gentrans\">GenTrans</a></strong><div>让我们说中文</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/BigBlueBaby/InputSpark\">InputSpark</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/20575-smart-input-source\">Smart Input Source</a></strong><div>注释说中文，代码说英文</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/AtomMaterialUI/a-file-icon-idea\">Atom Material Icons</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/one-dark/jetbrains-one-dark-theme\">One Dark Theme</a></strong><div>代码能跑是一码事，顺不顺眼是另一码事</div></div><div class=\"item\"><strong>Nyan Progress Bar / Pacman Progress Bar</strong><div>进度条走得慢，节目不能少</div><ul>\n<li><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/8575-nyan-progress-bar\">Nyan Progress Bar</a>：把 IDE 进度条换成彩虹猫</li>\n<li><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/14426-pacman-progress-bar\">Pacman Progress Bar</a>：看像素小人跑完一条进度条</li>\n</ul></div>",
+  "<div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/18824-codeglance-pro\">CodeGlance Pro</a></strong><div>代码太长？缩小了看</div><a class=\"plugin-shot\" href=\"演示素材/P3 工具篇/JetBrains IDE/插件/Snipaste_2026-11-30_23-34-49.png\" aria-label=\"放大：CodeGlance Pro 的编辑器代码缩略图\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/插件/Snipaste_2026-11-30_23-34-49.png\" alt=\"CodeGlance Pro 的编辑器代码缩略图\"></a></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/10080-rainbow-brackets\">Rainbow Brackets</a></strong><div>搁这俄罗斯套娃呢</div><a class=\"plugin-shot\" href=\"演示素材/P3 工具篇/JetBrains IDE/插件/Snipaste_2026-11-30_23-32-52.png\" aria-label=\"放大：Rainbow Brackets 的彩色嵌套括号\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/插件/Snipaste_2026-11-30_23-32-52.png\" alt=\"Rainbow Brackets 的彩色嵌套括号\"></a></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/9792-key-promoter-x\">Key Promoter X</a></strong><div>点我干嘛？按快捷键啊</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.jetbrains.com/guide/java/tips/presentation-assistant\">Presentation Assistant</a></strong><div>怎么让台下看见我按了啥</div><p>Presentation Assistant 会把刚按的快捷键显示在屏幕上，录教程也好用</p></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/8579-translation\">Translation</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/hiroaki404/gentrans\">GenTrans</a></strong><div>让我们说中文</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/BigBlueBaby/InputSpark\">InputSpark</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/20575-smart-input-source\">Smart Input Source</a></strong><div>注释说中文，代码说英文</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/AtomMaterialUI/a-file-icon-idea\">Atom Material Icons</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/one-dark/jetbrains-one-dark-theme\">One Dark Theme</a></strong><div>代码能跑是一码事，顺不顺眼是另一码事</div></div><div class=\"item\"><strong>Nyan Progress Bar / Pacman Progress Bar</strong><div>进度条走得慢，节目不能少</div><ul>\n<li><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/8575-nyan-progress-bar\">Nyan Progress Bar</a>：把 IDE 进度条换成彩虹猫</li>\n<li><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://plugins.jetbrains.com/plugin/14426-pacman-progress-bar\">Pacman Progress Bar</a>：看像素小人跑完一条进度条</li>\n</ul></div>",
   "4.1"
  ],
  [
@@ -543,14 +570,14 @@ const slides=[
   "4.2"
  ],
  [
-  "插件篇",
-  "4.3 / 浏览器",
-  "浏览器",
-  "",
-  "group",
-  "<div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.tampermonkey.net\">Tampermonkey</a></strong><div>我的网页，听我的</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://aixdownloader.com\">AIX Downloader</a></strong><div>右键没有原图？那我换个问法</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/Wu-Qizhen/ClassvivaQuestionHelper\">ClassvivaQuestionHelper</a></strong><div>那一年 Classviva 毁了我</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://chromewebstore.google.com/detail/kpbnombpnpcffllnianjibmpadjolanh\">ACG 助手</a></strong><div>B 站搭档</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/xifangczy/cat-catch\">猫抓</a></strong><div>猫抓老鼠也抓网页资源</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://magictrans.youdao.com\">有道灵动翻译</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://selecttranslate.com/zhHans/docs/start/introduction\">精挑翻译</a></strong><div>我们不生产中文，我们只是原文的搬运工</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.daxuesoutijiang.com\">大学搜题酱</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.quark.cn/articles23721\">夸克拍照搜题</a></strong><div>哪里不会拍哪里，So easy</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/GDUTMeow/gdut-course-grabber\">GDUT 抢课助手</a></strong><div>用了都说好</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://docs.ocsjs.com\">OCS 网课助手</a></strong><div>挂课有风险，偷懒需谨慎</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/CXRunfree/Autovisor\">Autovisor</a></strong><div>巧斗智慧树</div><ul>\n<li>自动挂课、自动答题</li>\n<li>刷时长</li>\n</ul></div>",
-  "4.3"
- ],
+ "插件篇",
+ "4.3 / 浏览器",
+ "浏览器",
+ "",
+ "group",
+ "<div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.tampermonkey.net\">Tampermonkey</a></strong><div>我的网页，听我的</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://aixdownloader.com\">AIX Downloader</a></strong><div>右键没有原图？那我换个问法</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/Wu-Qizhen/ClassvivaQuestionHelper\">ClassvivaQuestionHelper</a></strong><div>那一年 Classviva 毁了我</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://chromewebstore.google.com/detail/kpbnombpnpcffllnianjibmpadjolanh\">ACG 助手</a></strong><div>B 站搭档</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/xifangczy/cat-catch\">猫抓</a></strong><div>猫抓老鼠也抓网页资源</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://magictrans.youdao.com\">有道灵动翻译</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://selecttranslate.com/zhHans/docs/start/introduction\">精挑翻译</a></strong><div>我们不生产中文，我们只是原文的搬运工</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.daxuesoutijiang.com\">大学搜题酱</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.quark.cn/articles23721\">夸克拍照搜题</a></strong><div>哪里不会拍哪里，So easy</div></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/gildas-lormeau/SingleFile\">SingleFile</a></strong><div>这页教程，我打包带走了</div><p>把教程连同接线图存成一个 HTML 文件，断网也能翻</p></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.zotero.org/support/connector\">Zotero Connector</a></strong><div>论文存了，作者也别丢</div><p>打开论文详情页，一键把题名、作者和出处收进 Zotero</p></div><div class=\"item\"><strong><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.wappalyzer.com/apps/\">Wappalyzer</a></strong><div>猜猜这个网站用什么写的？</div><p>先猜它用了哪个框架，再点插件，看它识别出了哪些技术</p></div>",
+ "4.3"
+],
  [
   "网站篇",
   "5.1 / 学习与在线工具",

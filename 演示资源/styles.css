@@ -233,3 +233,21 @@ main:has(.serial-tools) .contentbox{border:0}
 main:has(.serial-tools) :is(#copy,.contentbox){text-shadow:0 2px 10px #080908}
 #app main {scrollbar-width:none}
 #app main::-webkit-scrollbar {display:none}
+#cut.plugin-cut {display:grid;place-content:center;text-align:center;cursor:pointer;pointer-events:auto;background:#151513;animation:plugin-open .45s ease-out both}
+#cut.plugin-cut:before {background:radial-gradient(ellipse at center,#74432d3a,transparent 65%),radial-gradient(#645948 1px,transparent 1px);background-size:auto,20px 20px}
+.connector {position:absolute;inset:0;display:grid;place-items:center;animation:connector-away .65s 1.45s ease-in both}
+.socket,.cartridge,.contact-wave {position:absolute;width:clamp(80px,11vw,184px);aspect-ratio:1;border-radius:14%}
+.socket {border:3px solid #b89c80;box-shadow:inset 0 0 0 9px #282621,0 10px 35px #0008;background:#10110f;transform:rotate(-8deg)}
+.cartridge {display:grid;place-items:center;box-sizing:border-box;border:6px solid #fc9564;background:linear-gradient(130deg,#ff9663,#d84c29);box-shadow:6px 10px 0 #78321e;color:#341e16;font:800 clamp(54px,8vw,120px)/1 var(--mono);animation:plug-seat 1.15s cubic-bezier(.2,.8,.25,1) both}
+.contact-wave {border:2px solid #ff9864;animation:plug-contact .7s .92s both}
+.plugin-heading {display:grid;gap:12px;animation:plug-title .75s 1.62s both}
+#cut.plugin-cut b {animation:none;line-height:1.18}
+@keyframes plugin-open {from{clip-path:inset(0 47%)}to{clip-path:inset(0)}}
+@keyframes plug-seat {0%{opacity:0;transform:perspective(650px) translate(34vw,-13vh) rotateY(-64deg) rotate(22deg)}78%{opacity:1;transform:translate(0,-10px) rotate(-8deg) scale(.89)}100%{transform:rotate(-8deg) scale(.84)}}
+@keyframes plug-contact {0%{opacity:0;transform:rotate(-8deg) scale(.9)}18%{opacity:.8}100%{opacity:0;transform:rotate(-8deg) scale(2.6)}}
+@keyframes connector-away {to{opacity:0;transform:scale(2.25)}}
+@keyframes plug-title {from{opacity:0;transform:scale(.87) translateY(16px)}to{opacity:1;transform:none}}
+.item:has(.plugin-shot) {position:relative;padding-right:clamp(90px,10vw,178px);min-height:clamp(63px,9vh,110px)}
+.plugin-shot {position:absolute;right:0;top:7px;bottom:7px;width:clamp(80px,9vw,158px);display:grid;place-items:center;border:1px solid var(--line);background:#181a19;cursor:zoom-in}
+.plugin-shot:hover,.plugin-shot:focus-visible {border-color:var(--hot)}
+.plugin-shot img {display:block;width:100%;height:100%;min-height:0;object-fit:contain}
