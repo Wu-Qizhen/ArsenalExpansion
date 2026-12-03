@@ -30,6 +30,7 @@ function chapterCut(chapter){
  panel.innerHTML='<small>FIELD KIT &nbsp; / &nbsp; '+pad(number)+'</small><b>'+chapter+'</b><i>'+pad(number)+'</i>';
  if (chapter === '工具 / 平台篇') powerOnWorkbench(panel);
  if (chapter === '插件篇') connectPlugin(panel);
+ if (chapter === '网站篇') openWebChapter(panel);
  document.body.append(panel);
  if (panel.classList.contains('chapter-hold')) { panel.onclick = advance; return; }
  panel.addEventListener('animationend',e=>{if(e.target===panel)panel.remove()});

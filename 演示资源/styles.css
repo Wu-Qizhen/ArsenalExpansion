@@ -251,3 +251,11 @@ main:has(.serial-tools) :is(#copy,.contentbox){text-shadow:0 2px 10px #080908}
 .plugin-shot {position:absolute;right:0;top:7px;bottom:7px;width:clamp(80px,9vw,158px);display:grid;place-items:center;border:1px solid var(--line);background:#181a19;cursor:zoom-in}
 .plugin-shot:hover,.plugin-shot:focus-visible {border-color:var(--hot)}
 .plugin-shot img {display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+#cut.web-cut {display:block;padding:0;pointer-events:auto;background:radial-gradient(ellipse at 70% 56%,#201c19,#101214 65%);animation:none;cursor:pointer}
+#cut.web-cut:before {background:radial-gradient(#e1b79127 .8px,transparent 1px);background-size:23px 23px;mask-image:linear-gradient(90deg,transparent,#000)}
+.web-cut canvas {position:absolute;inset:0;width:100%;height:100%}
+.web-heading {position:absolute;left:9%;top:42%;animation:web-caption 1.4s .45s both}
+#cut.web-cut b {display:block;margin-top:.09em;font-size:clamp(54px,8vw,145px);animation:none}
+.web-cut.leaving .web-heading {transition:opacity .35s ease,transform .65s ease;opacity:0;transform:translateX(-4vw);animation:none}
+@keyframes web-caption {from{clip-path:inset(0 100% 0 0);transform:translateY(14px)}to{clip-path:inset(0);transform:none}}
+@media(orientation:portrait){.web-heading{top:13%}}
