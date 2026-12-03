@@ -109,3 +109,22 @@ main.story-stage {display:block;padding:clamp(12px,2.2vw,32px) 0}
 .list-preview::after {border:1px solid #ff9d6029;background:radial-gradient(circle,#ffab6e39 1px,transparent 1.4px) 0 0/13px 13px;mask-image:radial-gradient(circle,#0000 29%,#000 70%)}
 .list-preview span {z-index:1;color:#ff784428;font:900 clamp(65px,min(15vw,26vh),235px)/1 system-ui,sans-serif;transform:rotate(-12deg);-webkit-text-stroke:1px #ff99576b}
 @media (prefers-reduced-motion:reduce) {.list-preview{transition:none}}
+.grade-gallery {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+.grade-gallery a {display:grid;gap:5px;min-width:0;text-align:center;font-size:.75em}
+.grade-gallery img {display:block;width:100%;height:clamp(92px,24vh,270px);object-fit:contain;background:#1c1d19;border:1px solid #ffffff20;border-radius:6px}
+.grade-gallery a:hover img,.grade-gallery a:focus-visible img {border-color:var(--hot)}
+@media(max-width:640px){.grade-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.screenshot-viewer {box-sizing:border-box;position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:44px;border:0;background:transparent;place-items:center}
+.screenshot-viewer[open] {display:grid}
+.screenshot-viewer::backdrop {background:#080909eb}
+.screenshot-viewer img {display:block;max-width:100%;max-height:calc(100dvh - 88px);object-fit:contain}
+.screenshot-viewer .close {position:absolute;top:12px;right:16px}
+body:has(.screenshot-viewer[open]) {overflow:hidden}
+@media(prefers-reduced-motion:no-preference) {
+ .screenshot-viewer[open]::backdrop {animation:screenshot-dim .35s ease-out both}
+ .screenshot-viewer[open].closing::backdrop {animation:screenshot-clear .24s ease-out both}
+ @keyframes screenshot-dim {from{opacity:0}to{opacity:1}}
+ @keyframes screenshot-clear {from{opacity:1}to{opacity:0}}
+}
+.grade-gallery > a:only-child {grid-column:1/-1;justify-self:start;width:min(100%,680px)}
+.grade-gallery > a:only-child img {height:auto;max-height:38vh}

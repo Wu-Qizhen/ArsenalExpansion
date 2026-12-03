@@ -194,3 +194,62 @@ if(firstSlide!==0 || reducedMotion.matches){
 }
 
 
+
+const screenshotViewer = document.createElement('dialog');
+screenshotViewer.className = 'screenshot-viewer';
+screenshotViewer.setAttribute('aria-label', '截图预览');
+screenshotViewer.innerHTML = '<button class="close" aria-label="关闭截图">×</button><img alt="">';
+document.body.append(screenshotViewer);
+const enlargedScreenshot = screenshotViewer.querySelector('img');
+let screenshotOrigin;
+let screenshotMotion;
+function animateScreenshot(closing) {
+ const from = screenshotOrigin.getBoundingClientRect();
+ const current = closing ? getComputedStyle(enlargedScreenshot) : null;
+ const start = current ? {transform:current.transform, opacity:current.opacity} : null;
+ screenshotMotion?.cancel();
+ const to = enlargedScreenshot.getBoundingClientRect();
+ const thumbScale = Math.min(from.width / to.width, from.height / to.height);
+ const dx = from.left + from.width / 2 - to.left - to.width / 2;
+ const dy = from.top + from.height / 2 - to.top - to.height / 2;
+ const thumb = 'translate(' + dx + 'px,' + dy + 'px) scale(' + thumbScale + ')';
+ const thumbnail = {transform:thumb,opacity:.55};
+ const frames = closing ? [start, thumbnail] : [thumbnail, {transform:'none',opacity:1}];
+ return enlargedScreenshot.animate(frames, {
+  duration:closing ? 240 : 350, easing:'cubic-bezier(.22,1,.36,1)', fill:'both'
+ });
+}
+function dismissScreenshot() {
+ if (screenshotViewer.classList.contains('closing')) return;
+ if (reducedMotion.matches || !screenshotMotion || !screenshotOrigin?.isConnected) {
+  screenshotViewer.close();
+  return;
+ }
+ screenshotViewer.classList.add('closing');
+ screenshotMotion = animateScreenshot(true);
+ screenshotMotion.onfinish = () => screenshotViewer.close();
+}
+screenshotViewer.addEventListener('close', () => {
+ screenshotMotion?.cancel();
+ screenshotMotion = null;
+ screenshotViewer.classList.remove('closing');
+});
+screenshotViewer.addEventListener('cancel', event => {
+ event.preventDefault();
+ dismissScreenshot();
+});
+screenshotViewer.addEventListener('click', event => {
+ if (event.target !== enlargedScreenshot) dismissScreenshot();
+});
+document.addEventListener('click', async event => {
+ const link = event.target.closest('.grade-gallery a');
+ if (!link || event.defaultPrevented || screenshotViewer.open) return;
+ event.preventDefault();
+ screenshotOrigin = link.querySelector('img');
+ enlargedScreenshot.src = link.href;
+ enlargedScreenshot.alt = screenshotOrigin.alt;
+ try { await enlargedScreenshot.decode(); } catch { /* Keep the image fallback visible. */ }
+ if (!link.isConnected || screenshotViewer.open) return;
+ screenshotViewer.showModal();
+ if (!reducedMotion.matches && enlargedScreenshot.naturalWidth) screenshotMotion = animateScreenshot(false);
+});
