@@ -37,22 +37,6 @@ main.cover-stage h1{animation:headline-on .92s cubic-bezier(.16,1,.3,1) both}
 #intro.leave{animation:ident-out .7s cubic-bezier(.72,0,.16,1) both}
 @keyframes ident-out{from{clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}to{clip-path:polygon(0 0,100% 0,100% -20%,0 0)}}
 
-#buildCue {
- color: #ff926d;
- font: 13px var(--mono);
- letter-spacing: .06em;
- min-height: 1.25em;
-}
-.build-item {
- transition: opacity .32s ease-out, transform .42s cubic-bezier(.16,1,.3,1);
-}
-.build-pending {
- opacity: 0;
- transform: translateX(16px);
-}
-@media (prefers-reduced-motion: reduce) {
- .build-item { transition: none; }
-}
 main.story-stage {display:block;padding:clamp(12px,2.2vw,32px) 0}
 .story-stage article {height:100%}
 .story-stage .visual {display:none}
@@ -104,3 +88,11 @@ main.story-stage {display:block;padding:clamp(12px,2.2vw,32px) 0}
 .loot.film-dock .story-prop {visibility:hidden}
 .film-mark {visibility:hidden}
 .film-focus-ring {position:absolute;left:50%;top:44%;width:min(38vw,44vh);aspect-ratio:1;border:1px solid #ff9768;box-shadow:0 0 25px #ff623732,inset 0 0 25px #ff623732;border-radius:50%;pointer-events:none}
+@media (prefers-reduced-motion: no-preference) {
+ .auto-build-item {animation: website-appear .36s ease-out both}
+ @keyframes website-appear {
+  from {visibility:hidden;opacity:0;transform:translateX(14px)}
+  to {visibility:visible;opacity:1;transform:none}
+ }
+}
+.list-awaiting {visibility:hidden}

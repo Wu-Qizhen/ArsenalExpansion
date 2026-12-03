@@ -20,37 +20,27 @@ function go(i, showAll = false){
  history.replaceState(null,'','#'+(at+1));draw(showAll);
  if(at===previous+1 && slides[at][0]!==slides[previous][0] && !reducedMotion.matches)chapterCut(slides[at][0]);
 }
-let buildItems = [];
-let visibleItems = 0;
-function updateBuild() {
- buildItems.forEach((item, i) => {
-  const visible = i < visibleItems;
-  item.classList.toggle('build-pending', !visible);
-  item.inert = !visible;
- });
- $('buildCue')?.replaceChildren(visibleItems < buildItems.length
-  ? '→ 逐项显示 · ' + visibleItems + ' / ' + buildItems.length
-  : '→ 下一页');
-}
 function retreat() {
  closeFilm();
- if (visibleItems > 0) {
-  visibleItems--;
-  updateBuild();
- } else if (slides[at][4] === "quote" && storyStep > 0) {
+ if (slides[at][4] === "quote" && storyStep > 0) {
   do { storyStep--; } while (storyStep > 0 && story[storyStep].scene === "thinking");
   draw();
  } else if (at > 0) {
   go(at - 1, true);
  }
 }
+function startListReveal() {
+ const pending = $('visual').querySelector('.list-awaiting');
+ if (!pending) return false;
+ pending.classList.remove('list-awaiting');
+ pending.inert = false;
+ pending.querySelectorAll(':scope > li').forEach(item => item.classList.add('auto-build-item'));
+ return true;
+}
+document.querySelector('main').addEventListener('click', startListReveal);
 function advance(){
+ if (startListReveal()) return;
  if (cancelFilm) return;
- if (visibleItems < buildItems.length) {
-  visibleItems++;
-  updateBuild();
-  return;
- }
  if(openingAt!==null)return;
  if(at===0&&!reducedMotion.matches){
   openingAt=performance.now();document.querySelector('main').classList.add('opening');
@@ -118,18 +108,15 @@ $('copy').innerHTML='<div class="eyebrow">'+chapter+' &nbsp;/&nbsp; '+en+'</div>
 if($('action'))$('action').onclick=at===slides.length-1?library:advance;
 $('visual').innerHTML=cover?'<div class="plate"></div><canvas role="img" aria-label="橙色立体工具箱"></canvas><div class="serial">FIG. 01 / TOOL CASE</div><div class="caption">Drag to rotate &nbsp; / &nbsp; KIT–01</div>':'<div class="contentbox">'+rows+'</div>';
 }
-buildItems = [];
-visibleItems = 0;
 if (type === 'detail' && ['1.1', '1.2.1', '1.2.2'].includes(slides[at][6])) {
- const box = $('visual').querySelector('.contentbox');
- buildItems = [...box.querySelectorAll(':scope > ol > li')];
- const cue = document.createElement('p');
- cue.id = 'buildCue';
- cue.setAttribute('aria-live', 'polite');
- box.prepend(cue);
- visibleItems = showAll ? buildItems.length : 0;
- buildItems.forEach(item => item.classList.add('build-item'));
- updateBuild();
+ const list = $('visual').querySelector('.contentbox > ol');
+ if (list) {
+  list.classList.add('list-awaiting');
+  list.inert = true;
+  Array.from(list.children).forEach((item, index) => {
+   item.style.animationDelay = (230 * index) + 'ms';
+  });
+ }
 }
 main.scrollTop=0;
 for(const el of [$('copy'),$('visual')]){el.classList.remove('enter');void el.offsetWidth;el.classList.add('enter')}
