@@ -155,15 +155,51 @@ const slides=[
   "<ul>\n<li>课堂上卡住的知识点，换一位老师、换一种讲法再听一次</li>\n</ul>",
   "2.3"
  ],
- [
-  "工具 / 平台篇",
-  "3.1 / 开发工具",
-  "开放世界 IDE",
-  "",
-  "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.jetbrains.com/products\">JetBrains IDEs</a></div><ul>\n<li><strong>角色</strong>：IDEA 主攻 Java/Kotlin，CLion 侧重 C/C++ 和 CMake，PyCharm 更适合 Python、数据处理和科研笔记。内置功能齐全，共享一套界面和操作习惯，也能通过内置支持编辑其他语言</li>\n<li><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"./IDEA 常用快捷键.md\"><strong>武器</strong></a></li>\n<li><strong>圣遗物</strong>：丰富的插件市场</li>\n<li><strong>皮肤</strong>：主题、图标、代码配色、背景都能换</li>\n<li><strong>每日委托</strong>：打断点、跑测试、Commit</li>\n</ul>",
-  "3.1.1"
- ],
+[
+ "工具 / 平台篇",
+ "3.1 / JetBrains IDE",
+ "JetBrains IDEs",
+ "用 CLion 写 C/C++，用 PyCharm 分析实验数据，用 IntelliJ IDEA 开发 Java / Kotlin 项目。熟悉一套操作，就能带到下一个项目",
+ "detail",
+ "<div class=\"jb-orbit\" aria-hidden=\"true\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/Logo/jetbrains.svg\" alt=\"\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/Logo/idea.svg\" alt=\"\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/Logo/webstorm.svg\" alt=\"\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/Logo/rubymine.svg\" alt=\"\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/Logo/pycharm.svg\" alt=\"\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/Logo/clion.svg\" alt=\"\"></div><a class=\"jb-products\" href=\"https://www.jetbrains.com/products\" target=\"_blank\" rel=\"noopener noreferrer\">探索开发工具 ↗</a>",
+ "3.1.1"
+],
+[
+ "工具 / 平台篇",
+ "3.1 / JetBrains IDE",
+ "读陌生代码，<br>从哪儿下手？",
+ "武器 · 快捷键",
+ "detail",
+ "<div class=\"jb-keys\"><p><kbd>Ctrl + B</kbd> 跳到函数定义</p><p><kbd>Ctrl + P</kbd> 查看方法参数</p><p><kbd>Ctrl + E</kbd> 找回刚读过的文件</p></div><a href=\"./IDEA 常用快捷键.md\" target=\"_blank\" rel=\"noopener noreferrer\">查看完整快捷键清单 ↗</a>",
+ "3.1.1"
+],
+[
+ "工具 / 平台篇",
+ "3.1 / JetBrains IDE",
+ "圣遗物",
+ "JetBrains Marketplace",
+ "detail",
+ "<div class=\"jb-composition relic\" style=\"--wash:url('演示素材/P3 工具篇/JetBrains IDE/圣遗物/Snipaste_2026-12-03_14-14-13.png')\"><a href=\"演示素材/P3 工具篇/JetBrains IDE/圣遗物/Snipaste_2026-12-03_14-13-57.png\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/圣遗物/Snipaste_2026-12-03_14-13-57.png\" alt=\"插件市场网页\"></a><a href=\"演示素材/P3 工具篇/JetBrains IDE/圣遗物/Snipaste_2026-12-03_14-14-13.png\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/圣遗物/Snipaste_2026-12-03_14-14-13.png\" alt=\"IDE 内的插件市场\"></a></div><a class=\"jb-products\" href=\"https://plugins.jetbrains.com\" target=\"_blank\" rel=\"noopener noreferrer\">打开插件市场 ↗</a>",
+ "3.1.1"
+],
+[
+ "工具 / 平台篇",
+ "3.1 / JetBrains IDE",
+ "皮肤",
+ "主题、图标与代码配色",
+ "detail",
+ "<div class=\"jb-composition skin\" style=\"--wash:url('演示素材/P3 工具篇/JetBrains IDE/皮肤/Snipaste_2026-12-03_14-16-48.png')\"><a href=\"演示素材/P3 工具篇/JetBrains IDE/皮肤/Snipaste_2026-12-03_14-16-48.png\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/皮肤/Snipaste_2026-12-03_14-16-48.png\" alt=\"One Dark Theme\"></a></div>",
+ "3.1.1"
+],
+[
+ "工具 / 平台篇",
+ "3.1 / JetBrains IDE",
+ "每日委托",
+ "TODO　/　调试　/　Git ...",
+ "detail",
+ "<div class=\"jb-composition daily\" style=\"--wash:url('演示素材/P3 工具篇/JetBrains IDE/每日委托/Snipaste_2026-12-03_16-23-52.png')\"><a href=\"演示素材/P3 工具篇/JetBrains IDE/每日委托/Snipaste_2026-12-03_16-13-40.png\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/每日委托/Snipaste_2026-12-03_16-13-40.png\" alt=\"TODO\"></a><a href=\"演示素材/P3 工具篇/JetBrains IDE/每日委托/mmexport1796286027898.jpg\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/每日委托/mmexport1796286027898.jpg\" alt=\"调试\"></a><a href=\"演示素材/P3 工具篇/JetBrains IDE/每日委托/Snipaste_2026-12-03_16-23-52.png\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"演示素材/P3 工具篇/JetBrains IDE/每日委托/Snipaste_2026-12-03_16-23-52.png\" alt=\"Git\"></a></div>",
+ "3.1.1"
+],
  [
   "工具 / 平台篇",
   "3.1 / 开发工具",
@@ -197,7 +233,7 @@ const slides=[
   "板还没寄到，能不能先点个灯",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wokwi.com/projects/new\">Wokwi</a></div><p>在仿真里接好 LED 和电阻，运行程序，看灯有没有按预期闪烁。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://wokwi.com/projects/new\">Wokwi</a></div><p>在仿真里接好 LED 和电阻，运行程序，看灯有没有按预期闪烁</p>",
   "3.1.5"
  ],
  [
@@ -206,7 +242,7 @@ const slides=[
   "单片机，I want to play a game",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://gnutoolchains.com/arm-eabi/openocd\">OpenOCD</a></div><p>连接调试器后，给单片机烧录程序，配合 GDB 停在断点看变量。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://gnutoolchains.com/arm-eabi/openocd\">OpenOCD</a></div><p>连接调试器后，给单片机烧录程序，配合 GDB 停在断点看变量</p>",
   "3.1.6"
  ],
  [
@@ -219,21 +255,21 @@ const slides=[
   "3.1.7"
  ],
  [
-  "工具 / 平台篇",
-  "3.1 / 开发工具",
-  "串口的神",
-  "",
-  "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.vofa.plus\">VOFA+</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://serial.baud-dance.com\">波特律动串口助手</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/Wu-Qizhen/Hephaestus\">Hephaestus</a></div><p>让单片机通过串口发送采样值，在电脑上观察读数和波形。</p>",
-  "3.1.8"
- ],
+ "工具 / 平台篇",
+ "3.1 / 开发工具",
+ "串口的神",
+ "让单片机通过串口发送采样值，在电脑上观察读数和波形",
+ "detail",
+ "<div class=\"product serial-tools\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.vofa.plus\">VOFA+</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://serial.baud-dance.com\">波特律动串口助手</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/Wu-Qizhen/Hephaestus\">Hephaestus</a></div>",
+ "3.1.8"
+],
  [
   "工具 / 平台篇",
   "3.1 / 开发工具",
   "马特拉吧",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.mathworks.com/products/matlab.html\">MATLAB</a></div><p>把实验数据读成矩阵，算出结果，再画一张能放进报告的图。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.mathworks.com/products/matlab.html\">MATLAB</a></div><p>把实验数据读成矩阵，算出结果，再画一张能放进报告的图</p>",
   "3.1.9"
  ],
  [
@@ -242,7 +278,7 @@ const slides=[
   "传统视觉不存在了",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/ultralytics/assets/releases\">Ultralytics</a></div><p>从一个现成的视觉模型开始，看看它能在照片里框出哪些目标。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/ultralytics/assets/releases\">Ultralytics</a></div><p>从一个现成的视觉模型开始，看看它能在照片里框出哪些目标</p>",
   "3.1.10"
  ],
  [
@@ -251,7 +287,7 @@ const slides=[
   "让数据再飞一会儿，我倒回去看看",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://foxglove.dev/download\">Foxglove</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://rerun.io\">Rerun</a></div><p>把一次实验的数据录下来，回到出错的那一刻看传感器读数。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://foxglove.dev/download\">Foxglove</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://rerun.io\">Rerun</a></div><p>把一次实验的数据录下来，回到出错的那一刻看传感器读数</p>",
   "3.1.11"
  ],
  [
@@ -260,7 +296,7 @@ const slides=[
   "建模从入门到放弃，再从放弃到入门",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.freecad.org\">FreeCAD</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://openscad.org\">OpenSCAD</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.autodesk.com/products/fusion-360/overview\">Autodesk Fusion</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.solidworks.com\">SOLIDWORKS</a></div><p>给电路板做外壳时，先确定安装孔的位置，再考虑外形。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.freecad.org\">FreeCAD</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://openscad.org\">OpenSCAD</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.autodesk.com/products/fusion-360/overview\">Autodesk Fusion</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.solidworks.com\">SOLIDWORKS</a></div><p>给电路板做外壳时，先确定安装孔的位置，再考虑外形</p>",
   "3.1.12"
  ],
  [
@@ -269,7 +305,7 @@ const slides=[
   "螺丝、齿轮不用自己画",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.global-dsc.cn/dggj\">大国工匠</a></div><p>搭装配体时，先找尺寸合适的标准件模型。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.global-dsc.cn/dggj\">大国工匠</a></div><p>搭装配体时，先找尺寸合适的标准件模型</p>",
   "3.1.13"
  ],
  [
@@ -278,7 +314,7 @@ const slides=[
   "别再传最终版真的最终.zip",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com\">GitHub</a></div><p>和队友改同一个项目时，用提交记录查清谁在什么时候改了哪几行。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com\">GitHub</a></div><p>和队友改同一个项目时，用提交记录查清谁在什么时候改了哪几行</p>",
   "3.2.1"
  ],
  [
@@ -287,7 +323,7 @@ const slides=[
   "新型挖矿",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://huggingface.co/models\">Hugging Face</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.modelscope.cn/home\">ModelScope</a></div><p>按任务找模型，先读模型说明，再挑一个样例试跑。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://huggingface.co/models\">Hugging Face</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.modelscope.cn/home\">ModelScope</a></div><p>按任务找模型，先读模型说明，再挑一个样例试跑</p>",
   "3.2.2"
  ],
  [
@@ -296,7 +332,7 @@ const slides=[
   "从此爱上建模",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://makerworld.com.cn/zh\">MakerWorld</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.printables.com/model/818975-compact-robot-arm-arduino-3d-printed\">Printables</a></div><p>需要打印一个桌面支架？先去模型社区找找已有设计。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://makerworld.com.cn/zh\">MakerWorld</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.printables.com/model/818975-compact-robot-arm-arduino-3d-printed\">Printables</a></div><p>需要打印一个桌面支架？先去模型社区找找已有设计</p>",
   "3.2.3"
  ],
  [
@@ -305,7 +341,7 @@ const slides=[
   "三年训练，五年标注",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://universe.roboflow.com\">Roboflow Universe</a></div><p>想做目标检测，先看看别人如何给图像标注类别和边界框。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://universe.roboflow.com\">Roboflow Universe</a></div><p>想做目标检测，先看看别人如何给图像标注类别和边界框</p>",
   "3.2.4"
  ],
  [
@@ -314,7 +350,7 @@ const slides=[
   "授人以板，不如授人以原理图",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://oshwhub.com\">立创开源硬件平台</a></div><p>看别人如何把芯片手册里的参考电路画成一块板。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://oshwhub.com\">立创开源硬件平台</a></div><p>看别人如何把芯片手册里的参考电路画成一块板</p>",
   "3.2.5"
  ],
  [
@@ -332,7 +368,7 @@ const slides=[
   "你的 Office 还要激活？",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://otp.landian.vip\">Office Tool Plus</a></div><p>在安装 Office 时选择需要的组件，管理已有安装。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://otp.landian.vip\">Office Tool Plus</a></div><p>在安装 Office 时选择需要的组件，管理已有安装</p>",
   "3.3.2"
  ],
  [
@@ -341,7 +377,7 @@ const slides=[
   "文件找不到？Everything 一下，你就知道",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.voidtools.com\">Everything</a></div><p>记得文件名里的两个字？用它们找回上周的实验记录。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.voidtools.com\">Everything</a></div><p>记得文件名里的两个字？用它们找回上周的实验记录</p>",
   "3.3.3"
  ],
  [
@@ -359,7 +395,7 @@ const slides=[
   "他的电脑怎么半夜动起来了",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://sunlogin.oray.com\">向日葵远程控制</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://uuyc163.net\">网易 UU 远程</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.todesk.com\">ToDesk</a></div><p>出门忘了带实验数据？远程连接自己获准使用的电脑。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://sunlogin.oray.com\">向日葵远程控制</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://uuyc163.net\">网易 UU 远程</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.todesk.com\">ToDesk</a></div><p>出门忘了带实验数据？远程连接自己获准使用的电脑</p>",
   "3.3.5"
  ],
  [
@@ -368,7 +404,7 @@ const slides=[
   "贴图，爽！",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.snipaste.com\">Snipaste</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://sunnycapturer.xmuli.tech\">SunnyCapturer</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pixpin.cn\">PixPin</a></div><p>截下芯片引脚表，钉在编辑器旁边，连线时随时对照。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.snipaste.com\">Snipaste</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://sunnycapturer.xmuli.tech\">SunnyCapturer</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://pixpin.cn\">PixPin</a></div><p>截下芯片引脚表，钉在编辑器旁边，连线时随时对照</p>",
   "3.3.6"
  ],
  [
@@ -377,7 +413,7 @@ const slides=[
   "我怎么同时开俩个",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ieway.cn\">EV 录屏</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://obsproject.com/ja\">OBS Studio</a></div><p>把一次成功的实验录下来，答辩时可以重放。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ieway.cn\">EV 录屏</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://obsproject.com/ja\">OBS Studio</a></div><p>把一次成功的实验录下来，答辩时可以重放</p>",
   "3.3.7"
  ],
  [
@@ -386,7 +422,7 @@ const slides=[
   "诶嘿",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/zzzgydi/clash-verge\">Clash Verge</a></div><p>在桌面上管理代理配置，查看当前连接状态。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/zzzgydi/clash-verge\">Clash Verge</a></div><p>在桌面上管理代理配置，查看当前连接状态</p>",
   "3.3.8"
  ],
  [
@@ -395,7 +431,7 @@ const slides=[
   "<del>Steam</del> GitHub 加速器",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/BeyondDimension/SteamTools\">Watt Toolkit</a></div><p>遇到平台连接慢时，查看可用的网络加速选项。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/BeyondDimension/SteamTools\">Watt Toolkit</a></div><p>遇到平台连接慢时，查看可用的网络加速选项</p>",
   "3.3.9"
  ],
  [
@@ -404,7 +440,7 @@ const slides=[
   "Markdown 的究极形态",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://typora.io\">Typora</a></div><p>用 Markdown 写实验报告，边写边看标题、公式和表格的样子。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://typora.io\">Typora</a></div><p>用 Markdown 写实验报告，边写边看标题、公式和表格的样子</p>",
   "3.3.10"
  ],
  [
@@ -413,7 +449,7 @@ const slides=[
   "你的思维 Map",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xmind.com\">Xmind</a></div><p>把一学期的知识点展开成树，复习时逐个回看。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://xmind.com\">Xmind</a></div><p>把一学期的知识点展开成树，复习时逐个回看</p>",
   "3.3.11"
  ],
  [
@@ -422,7 +458,7 @@ const slides=[
   "框架怎么画？",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.drawio.com\">Draw.io</a></div><p>用方框画模块，用箭头标清数据从哪里来、到哪里去。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.drawio.com\">Draw.io</a></div><p>用方框画模块，用箭头标清数据从哪里来、到哪里去</p>",
   "3.3.12"
  ],
  [
@@ -431,7 +467,7 @@ const slides=[
   "批量下载「学习资料」",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/iuroc/bilidown\">Bilidown</a></div><p>整理可以下载的课程视频，方便离线观看。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/iuroc/bilidown\">Bilidown</a></div><p>整理可以下载的课程视频，方便离线观看</p>",
   "3.3.13"
  ],
  [
@@ -440,7 +476,7 @@ const slides=[
   "把两小时视频压成五分钟笔记",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://docs.bilinote.app/guide/introduction\">BiliNote</a></div><p>复习一段长视频时，先从笔记里定位要回看的部分。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://docs.bilinote.app/guide/introduction\">BiliNote</a></div><p>复习一段长视频时，先从笔记里定位要回看的部分</p>",
   "3.3.14"
  ],
  [
@@ -449,7 +485,7 @@ const slides=[
   "全平台下载工具",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/imfile-io/imfile-desktop\">ImFile</a></div><p>把下载任务集中管理，随时查看传输进度。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/imfile-io/imfile-desktop\">ImFile</a></div><p>把下载任务集中管理，随时查看传输进度</p>",
   "3.3.15"
  ],
  [
@@ -458,7 +494,7 @@ const slides=[
   "除了 CV 还是 CV",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://hluk.github.io/CopyQ\">CopyQ</a> / ClipboardHistory（Win 11 Clipboard）</div><p>从剪贴板历史里找回刚才复制过的命令和路径。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://hluk.github.io/CopyQ\">CopyQ</a> / ClipboardHistory（Win 11 Clipboard）</div><p>从剪贴板历史里找回刚才复制过的命令和路径</p>",
   "3.4.1"
  ],
  [
@@ -467,7 +503,7 @@ const slides=[
   "MT 管理器？",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://apps.kde.org/dolphin\">Dolphin</a></div><p>在 KDE 桌面里浏览、整理和移动项目文件。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://apps.kde.org/dolphin\">Dolphin</a></div><p>在 KDE 桌面里浏览、整理和移动项目文件</p>",
   "3.4.2"
  ],
  [
@@ -476,7 +512,7 @@ const slides=[
   "嘘",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/mihomo-party-org/clash-party\">Clash Party</a></div><p>为 Linux 桌面管理代理配置。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/mihomo-party-org/clash-party\">Clash Party</a></div><p>为 Linux 桌面管理代理配置</p>",
   "3.4.3"
  ],
  [
@@ -485,7 +521,7 @@ const slides=[
   "感觉是 DeepSeek 的闺蜜？",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.docker.com\">Docker</a></div><p>把项目依赖装进容器，让队友也能启动同一套环境。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.docker.com\">Docker</a></div><p>把项目依赖装进容器，让队友也能启动同一套环境</p>",
   "3.4.4"
  ],
  [
@@ -521,7 +557,7 @@ const slides=[
   "一图胜千言，矩阵先看图",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.totuma.cn/algorithms/graph/struct-mat.html\">图码</a></div><p>在邻接矩阵和图之间来回对照，看清一行数字表示哪些边。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.totuma.cn/algorithms/graph/struct-mat.html\">图码</a></div><p>在邻接矩阵和图之间来回对照，看清一行数字表示哪些边</p>",
   "5.1.1"
  ],
  [
@@ -530,7 +566,7 @@ const slides=[
   "题海无涯，套路作舟",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://leetcode.cn/studyplan/top-interview-150\">LeetCode</a></div><p>从一道题开始，提交解法，再看哪些测试用例没过。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://leetcode.cn/studyplan/top-interview-150\">LeetCode</a></div><p>从一道题开始，提交解法，再看哪些测试用例没过</p>",
   "5.1.2"
  ],
  [
@@ -548,7 +584,7 @@ const slides=[
   "读书破万卷，万方先开卷",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.wanfangdata.com.cn\">万方数据</a></div><p>查中文期刊、硕博论文和会议论文，做文献综述时可以和维普交叉查。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.wanfangdata.com.cn\">万方数据</a></div><p>查中文期刊、硕博论文和会议论文，做文献综述时可以和维普交叉查</p>",
   "5.1.4"
  ],
  [
@@ -566,7 +602,7 @@ const slides=[
   "想偷点书？",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://z-library.cc\">Z-Library</a></div><p>检索电子书时，记下作者、书名和版本，方便核对资料。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://z-library.cc\">Z-Library</a></div><p>检索电子书时，记下作者、书名和版本，方便核对资料</p>",
   "5.1.6"
  ],
  [
@@ -593,7 +629,7 @@ const slides=[
   "1+1=？",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.wolframalpha.com\">WolframAlpha</a></div><p>输入一个积分或方程，用计算结果核对手算过程。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.wolframalpha.com\">WolframAlpha</a></div><p>输入一个积分或方程，用计算结果核对手算过程</p>",
   "5.1.8"
  ],
  [
@@ -602,7 +638,7 @@ const slides=[
   "LaTeX 这一块",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.latexlive.com\">LaTeX Live</a></div><p>写好一行公式，先看排版效果，再放进实验报告。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.latexlive.com\">LaTeX Live</a></div><p>写好一行公式，先看排版效果，再放进实验报告</p>",
   "5.1.9"
  ],
  [
@@ -611,7 +647,7 @@ const slides=[
   "PDF 的事，交给它们",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://smallpdf.com\">Smallpdf</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ilovepdf.com/zh-cn\">iLovePDF</a></div><p>把几份实验报告合成一个 PDF，或拆出要交的页面。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://smallpdf.com\">Smallpdf</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ilovepdf.com/zh-cn\">iLovePDF</a></div><p>把几份实验报告合成一个 PDF，或拆出要交的页面</p>",
   "5.1.10"
  ],
  [
@@ -620,7 +656,7 @@ const slides=[
   "软件也要全家桶",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ruancang.net\">软仓</a></div><p>按分类寻找桌面软件和相关资料。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.ruancang.net\">软仓</a></div><p>按分类寻找桌面软件和相关资料</p>",
   "5.2.1"
  ],
  [
@@ -629,7 +665,7 @@ const slides=[
   "镜像千万个，校验第一条",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://msdn.itellyou.cn\">MSDN，我告诉你</a></div><p>找系统镜像时，把下载文件的校验值和发布记录对一遍。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://msdn.itellyou.cn\">MSDN，我告诉你</a></div><p>找系统镜像时，把下载文件的校验值和发布记录对一遍</p>",
   "5.2.2"
  ],
  [
@@ -638,7 +674,7 @@ const slides=[
   "你的 GitHub 下载条还在罚站？",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://gh-proxy.com\">GitHub 加速</a></div><p>下载仓库里的公开文件时，可以尝试原文收录的加速入口。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://gh-proxy.com\">GitHub 加速</a></div><p>下载仓库里的公开文件时，可以尝试原文收录的加速入口</p>",
   "5.2.3"
  ],
  [
@@ -674,7 +710,7 @@ const slides=[
   "妈妈我的电脑自己操作起来了",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://openai.com/codex\">ChatGPT（Codex）</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/openai/codex\">Codex CLI</a></div><p>给出项目目录和具体验收条件，让代码助手完成一个小改动。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://openai.com/codex\">ChatGPT（Codex）</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/openai/codex\">Codex CLI</a></div><p>给出项目目录和具体验收条件，让代码助手完成一个小改动</p>",
   "6.1.1"
  ],
  [
@@ -683,7 +719,7 @@ const slides=[
   "Claude 一开源，Agent 开满田",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.anthropic.com/claude-code\">Claude Code</a></div><p>在终端里围绕同一份代码，连续追问实现、修改和测试。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.anthropic.com/claude-code\">Claude Code</a></div><p>在终端里围绕同一份代码，连续追问实现、修改和测试</p>",
   "6.1.2"
  ],
  [
@@ -692,7 +728,7 @@ const slides=[
   "按钮自己点了",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://antigravity.google\">Google Antigravity</a></div><p>给一个小任务，观察代理如何调用工具并汇报结果。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://antigravity.google\">Google Antigravity</a></div><p>给一个小任务，观察代理如何调用工具并汇报结果</p>",
   "6.1.3"
  ],
  [
@@ -701,7 +737,7 @@ const slides=[
   "本来是来写代码的，怎么开始养鱼了",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/xue-ding-e/DSH-Next\">DSH Next</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/deepseek-ai/deepseek-harness\">DeepSeek Harness</a> </div><p>从同一项编码任务出发，试试不同的智能体工作环境。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/xue-ding-e/DSH-Next\">DSH Next</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/deepseek-ai/deepseek-harness\">DeepSeek Harness</a> </div><p>从同一项编码任务出发，试试不同的智能体工作环境</p>",
   "6.1.4"
  ],
  [
@@ -719,7 +755,7 @@ const slides=[
   "周报每周写，口令不想每周念",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/NousResearch/hermes-agent\">Hermes Agent</a></div><p>把重复任务的要求记下来，下次写周报时继续用。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/NousResearch/hermes-agent\">Hermes Agent</a></div><p>把重复任务的要求记下来，下次写周报时继续用</p>",
   "6.2.1"
  ],
  [
@@ -728,7 +764,7 @@ const slides=[
   "你还在抽卡吗",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.comfy.org/zh-cn\">ComfyUI</a></div><p>把生成流程连成节点，调整其中一步，再观察输出。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.comfy.org/zh-cn\">ComfyUI</a></div><p>把生成流程连成节点，调整其中一步，再观察输出</p>",
   "6.3.1"
  ],
  [
@@ -746,7 +782,7 @@ const slides=[
   "水印可以下班了",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://magiceraser.org\">MagicEraser</a></div><p>圈出照片里干扰画面的区域，观察修补后的背景。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://magiceraser.org\">MagicEraser</a></div><p>圈出照片里干扰画面的区域，观察修补后的背景</p>",
   "6.3.3"
  ],
  [
@@ -755,7 +791,7 @@ const slides=[
   "终于不用手动抠图",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.roboneo.com/zh\">RoboNeo</a></div><p>从一张产品照片开始，把主体从背景中分离。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.roboneo.com/zh\">RoboNeo</a></div><p>从一张产品照片开始，把主体从背景中分离</p>",
   "6.3.4"
  ],
  [
@@ -773,7 +809,7 @@ const slides=[
   "今天想换个模型",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/BigPizzaV3/CodexPlusPlus\">Codex++</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/farion1231/cc-switch\">CC Switch</a></div><p>在多个模型配置之间切换，给同一道题换一种做法。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/BigPizzaV3/CodexPlusPlus\">Codex++</a> / <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/farion1231/cc-switch\">CC Switch</a></div><p>在多个模型配置之间切换，给同一道题换一种做法</p>",
   "6.4.2"
  ],
  [
@@ -782,9 +818,9 @@ const slides=[
   "我的外接大脑能力又提升了",
   "",
   "detail",
-  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/ConardLi/garden-skills\">Garden Skills</a></div><p>把常用的工作方法整理成可以重复调用的技能。</p>",
+  "<div class=\"product\"><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://github.com/ConardLi/garden-skills\">Garden Skills</a></div><p>把常用的工作方法整理成可以重复调用的技能</p>",
   "6.4.3"
  ]
 ],
-['收尾','FIELD KIT','下次轮到你说，<br>「这个很简单」。','挑一件趁手的装备，今天就用它解决一件小事。','case']
+['收尾','FIELD KIT','下次轮到你说，<br>「这个很简单」','挑一件趁手的装备，今天就用它解决一件小事','case']
 ];
