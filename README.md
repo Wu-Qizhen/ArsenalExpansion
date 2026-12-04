@@ -1,5 +1,12 @@
 # 🧰 省力也是一门手艺
 
+[![GitHub Stars](https://img.shields.io/github/stars/Wu-Qizhen/ArsenalExpansion?style=social)](https://github.com/Wu-Qizhen/ArsenalExpansion/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/Wu-Qizhen/ArsenalExpansion?style=social)](https://github.com/Wu-Qizhen/ArsenalExpansion/forks)
+[![README 访问次数](https://hits.sh/github.com/Wu-Qizhen/ArsenalExpansion.svg?label=views)](https://hits.sh/github.com/Wu-Qizhen/ArsenalExpansion/)
+
+[![IDEA 快捷键](https://img.shields.io/badge/IDEA-快捷键-6154B8)](IDEA%20%E5%B8%B8%E7%94%A8%E5%BF%AB%E6%8D%B7%E9%94%AE.md)
+[![演示文件](https://img.shields.io/badge/HTML-演示文件-E86F40)](README.html)
+
 > 初到广工，你以为读电子信息最费的是脑子。读了半学期才发现，脑子还没开始费，耐心已经用完了。
 > 
 > 老师说「这个很简单」，师兄说「我当年也是这么过来的」。你赶紧追问他当年怎么弄的。
@@ -456,7 +463,7 @@ Presentation Assistant 会把刚按的快捷键显示在屏幕上，录教程也
 
 这套键位主要用来写代码。MT（双模敲击）可以给点按和长按分配不同动作，比如点按数字 3 输入数字，长按就能在 IDEA 里查找用法。DKS（动态按键）按键程触发动作，这里给右 Shift 和右 Alt 都设了点按快捷键
 
-键盘发出的是同一组按键，具体动作由当前软件决定。比如点一下右 Shift，写 Markdown 时可以插入代码块，切回 IDEA 就能打开 Git 推送窗口。[查看交互键盘](装备库演示.html#97)
+键盘发出的是同一组按键，具体动作由当前软件决定。比如点一下右 Shift，写 Markdown 时可以插入代码块，切回 IDEA 就能打开 Git 推送窗口。[查看交互键盘](README.html#97)
 
 | 实体键 | 触发方式 | 输出 | 常用场景 |
 | --- | --- | --- | --- |
@@ -488,7 +495,7 @@ Presentation Assistant 会把刚按的快捷键显示在屏幕上，录教程也
 
 ### 7.2 电磁滚轮鼠标 · 拇指也能写快捷键
 
-我把经常连着做的两件事放在上下侧键上。改完代码，按上侧键格式化，再按下侧键切到浏览器看效果。[查看鼠标按键位置](装备库演示.html#98)
+我把经常连着做的两件事放在上下侧键上。改完代码，按上侧键格式化，再按下侧键切到浏览器看效果。[查看鼠标按键位置](README.html#98)
 
 | 控件 | 设置 | 常用场景 |
 | --- | --- | --- |
@@ -496,3 +503,7 @@ Presentation Assistant 会把刚按的快捷键显示在屏幕上，录教程也
 | 下侧键 | `Alt + Tab` | Windows 切换窗口，在 IDE 和浏览器之间来回看 |
 | 侧滑键 | 横向滚动 | 看宽表格时，用拇指滑到右侧列 |
 | 电磁滚轮 | 纵向滚动 | 快速翻阅长日志和课程讲义 |
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=Wu-Qizhen/ArsenalExpansion&type=Date)](https://www.star-history.com/#Wu-Qizhen/ArsenalExpansion&Date)
