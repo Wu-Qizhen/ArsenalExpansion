@@ -2,7 +2,12 @@ main.mouse-stage{display:grid;grid-template:1fr / 1fr;align-items:center;padding
 .mouse-stage #visual{display:none}
 .mouse-stage #copy{width:min(100%,182vh,1600px);margin:auto}
 .mouse-head small,.mouse-view figcaption{font:600 .8rem var(--mono);color:#ff9e72;letter-spacing:.15em}
-.mouse-head h1{font-size:clamp(34px,6vh,80px);margin:.25em 0 .45em}
+.mouse-head{display:flex;align-items:center;gap:1rem;margin:0 0 1vh}
+.mouse-head h1{font-size:1rem;letter-spacing:.04em;margin:0;color:var(--soft);font-weight:600}
+@media(orientation:landscape){
+ main.mouse-stage{container-type:size}
+ .mouse-stage #copy{width:min(98%,calc((100cqh - 2.5rem)*2.36),1600px)}
+}
 .mouse-gallery{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-block:1px solid #525955;background:radial-gradient(ellipse at 33% 52%,#634c354f,transparent 45%),radial-gradient(ellipse at 66% 52%,#406b654f,transparent 45%),radial-gradient(#818b7b32 .8px,transparent 1px) 0 0/18px 18px,#141817}
 .mouse-gallery::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 42%,#a9ffdf13 49%,transparent 54%);animation:mouse-scan 1.7s ease-out both}
 .mouse-view{--signal:#ffab73;position:relative;margin:0;padding:5% 0 1%}

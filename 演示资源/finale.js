@@ -47,8 +47,24 @@ function mountFinale(main, title, lead, openLibrary) {
   return {time:time+elapsed-speedCues.at(-1)[0],rate:1};
  }
  const start=performance.now();
+ const app=document.getElementById('app');
+ let impact, fired=false;
+ function strike(){
+  fired=true;
+  // Compositor-driven kick remains visible even when the star field drops frames.
+  const frames=[
+   [0,0,0,1.025,0],[.055,-2.8,1.8,1.115,-.95],[.16,2.2,-1.18,1.085,.72],
+   [.28,-1.55,.85,1.065,-.45],[.41,1.0,-.61,1.044,.29],
+   [.55,-.55,.38,1.025,-.18],[.70,.26,-.18,1.014,.09],
+   [.84,-.10,.075,1.005,-.035],[1,0,0,1,0]
+  ];
+  impact=app.animate(frames.map(([offset,x,y,k,angle])=>({
+   offset,transform:'translate('+x+'vw,'+y+'vh) scale('+k+') rotate('+angle+'deg)',
+   easing:'cubic-bezier(.2,.75,.35,1)'
+  })),{duration:1050});
+ }
  function settle() {
-  ended=true;
+  ended=true;impact?.cancel();
   cancelAnimationFrame(handle);
   video.pause();video.hidden=true;
   surface.style.opacity=1;drawFinalOrbit(orbit,disc,19,field);
@@ -59,9 +75,10 @@ function mountFinale(main, title, lead, openLibrary) {
   const {time:t,rate}=finaleClock(elapsed);
   if(!video.hidden && Math.abs(video.playbackRate-rate)>.01)video.playbackRate=rate;
   surface.style.opacity=Math.max(0,Math.min(1,(t-3.9)/3.35));
+  if(!fired && t>=15.38)strike();
   drawFinalOrbit(orbit,disc,t,field);
   if(t>=7.4&&!video.hidden){video.pause();video.hidden=true}
-  if(t>=15.6 && !screen.classList.contains('signed'))reveal();
+  if(t>=16.45 && !screen.classList.contains('signed'))reveal();
 
   handle=requestAnimationFrame(tick);
  }
@@ -78,7 +95,7 @@ function mountFinale(main, title, lead, openLibrary) {
   handle=requestAnimationFrame(tick);
  }
  return () => {
-  cancelAnimationFrame(handle);resize.disconnect();disc.onload=null;field?.dispose();
+  impact?.cancel();cancelAnimationFrame(handle);resize.disconnect();disc.onload=null;field?.dispose();
   video.pause();
   video.removeAttribute('src');
   video.load();

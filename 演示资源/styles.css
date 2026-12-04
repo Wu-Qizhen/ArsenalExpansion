@@ -320,3 +320,5 @@ main.finale-stage {display:block;padding:0;overflow:hidden;margin:0 -4.2vw}
 
 .final-orbit{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0}
 .cosmic-field{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
+
+body:has(.finale-stage){overflow:hidden}
