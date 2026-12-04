@@ -91,7 +91,7 @@ function advance(){
 }
 let storyTimer;
 const story = [
- { line: '初到广工，你以为读电子信息最费的是脑子。读了半学期才发现，脑子还没开始费，耐心已经用完了。', scene: 'prologue', autoAfter: 6500 },
+ { line: '初到广工，你以为上大学最费的是脑子。读了半学期才发现，脑子还没开始费，耐心已经用完了。', scene: 'prologue', autoAfter: 6500 },
  { place: '遇到不会的，你先问老师。', speaker: '老师', line: '这个很简单。', action: '再问问师兄', scene: 'hall' },
  { speaker: '师兄', line: '我当年也是这么过来的。', action: '问：师兄，你当年怎么弄的？', scene: 'hall' },
  { place: '师兄想了半天。', speaker: '师兄', line: '……', scene: 'thinking', autoAfter: 1600 },
