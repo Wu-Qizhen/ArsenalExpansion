@@ -142,6 +142,8 @@ const main=document.querySelector('main');
 main.querySelectorAll('video').forEach(video => video.pause());
 if (type === 'finale') {
  disposeFinale=mountFinale(main,title,lead,library);
+} else if (type === 'mouse') {
+ mountMouse(main);
 } else if (type === 'keyboard') {
  mountKeyboard(main);
 } else if (type === 'blank') {
