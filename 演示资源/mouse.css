@@ -1,0 +1,31 @@
+main.mouse-stage{display:grid;grid-template:1fr / 1fr;align-items:center;padding:1vh 1vw;overflow:auto}
+.mouse-stage #visual{display:none}
+.mouse-stage #copy{width:min(100%,182vh,1600px);margin:auto}
+.mouse-head small,.mouse-view figcaption{font:600 .8rem var(--mono);color:#ff9e72;letter-spacing:.15em}
+.mouse-head h1{font-size:clamp(34px,6vh,80px);margin:.25em 0 .45em}
+.mouse-gallery{position:relative;isolation:isolate;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-block:1px solid #525955;background:radial-gradient(ellipse at 33% 52%,#634c354f,transparent 45%),radial-gradient(ellipse at 66% 52%,#406b654f,transparent 45%),radial-gradient(#818b7b32 .8px,transparent 1px) 0 0/18px 18px,#141817}
+.mouse-gallery::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 42%,#a9ffdf13 49%,transparent 54%);animation:mouse-scan 1.7s ease-out both}
+.mouse-view{--signal:#ffab73;position:relative;margin:0;padding:5% 0 1%}
+.mouse-view+figure{--signal:#81e8d1}
+.mouse-view figcaption{position:absolute;top:5%;left:4%;color:var(--signal);border-left:2px solid;padding-left:.65em}
+.mouse-view+figure figcaption{left:auto;right:4%}
+.mouse-view svg{display:block;width:100%;overflow:visible}
+.mouse-product{filter:drop-shadow(2px 12px 9px #0009);animation:mouse-arrive .85s cubic-bezier(.16,.85,.25,1) both}
+.mouse-orbit{fill:#11131266;stroke:var(--signal);stroke-opacity:.24;stroke-dasharray:4 7}
+.mouse-link{cursor:pointer;color:var(--signal);outline:none}
+.mouse-wire{fill:none;stroke:currentColor;stroke-width:1.4;stroke-dasharray:1;animation:mouse-draw .85s var(--delay) both}
+.mouse-ring{fill:#10171599;stroke:currentColor}
+.mouse-dot{fill:currentColor}
+.mouse-tag{fill:#191e1df5;stroke:#66716a}
+.mouse-link text{pointer-events:none}
+.mouse-name{font:600 14px system-ui;fill:currentColor;letter-spacing:1px}
+.mouse-binding{font:650 22px Consolas,system-ui;fill:#fff8eb}
+.mouse-use{font:14px system-ui;fill:#c0cec8}
+.mouse-link:is(:hover,:focus-visible,[aria-pressed=true]) :is(.mouse-tag,.mouse-wire){stroke:currentColor;filter:drop-shadow(0 0 4px currentColor)}
+.mouse-link:is(:hover,:focus-visible,[aria-pressed=true]) .mouse-ring{transform-box:fill-box;transform-origin:center;animation:mouse-pulse 1.4s ease-out infinite}
+@keyframes mouse-pulse{to{transform:scale(1.9);opacity:.12}}
+@keyframes mouse-scan{from{transform:translateX(-80%)}to{transform:translateX(90%)}}
+@keyframes mouse-arrive{from{opacity:0;transform:translateY(20px)}}
+@keyframes mouse-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@media(max-width:760px) and (orientation:portrait){.mouse-gallery{grid-template-columns:1fr}.mouse-view{padding:0}.mouse-view svg{max-height:34vh}}
+@media(prefers-reduced-motion:reduce){.mouse-gallery::after{display:none}.mouse-gallery *{animation:none!important}}
