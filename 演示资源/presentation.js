@@ -31,6 +31,7 @@ function chapterCut(chapter){
  if (chapter === '工具 / 平台篇') powerOnWorkbench(panel);
  if (chapter === '插件篇') connectPlugin(panel);
  if (chapter === '网站篇') openWebChapter(panel);
+ if (chapter === '指尖行程') revealPeripherals(panel);
  if (chapter === 'AI 篇') openAIChapter(panel);
  document.body.append(panel);
  if (panel.classList.contains('chapter-hold')) { panel.onclick = advance; return; }
@@ -42,7 +43,7 @@ function go(i, showAll = false){
  clearTimeout(openingTimer);openingAt=null;document.querySelector('#cut')?.remove();
  at=Math.max(0,Math.min(i,slides.length-1));storyStep=0;
  history.replaceState(null,'','#'+(at+1));draw(showAll);
- if(at===previous+1 && slides[at][0]!==slides[previous][0] && !reducedMotion.matches)chapterCut(slides[at][0]);
+ if(slides[at][4]!=='finale' && at===previous+1 && slides[at][0]!==slides[previous][0] && (!reducedMotion.matches || slides[at][0]==='指尖行程'))chapterCut(slides[at][0]);
 }
 function retreat() {
  closeFilm();
@@ -135,10 +136,17 @@ function drawStory() {
  if (beat.autoAfter) storyTimer = setTimeout(advance, beat.autoAfter);
  $('visual').replaceChildren();
 }
-function draw(showAll = false){clearTimeout(storyTimer);cancelAnimationFrame(frame);const [chapter,en,title,lead,type,rows]=slides[at];const cover=type==='case',quote=type==='quote';
+let disposeFinale;
+function draw(showAll = false){disposeFinale?.();disposeFinale=null;clearTimeout(storyTimer);cancelAnimationFrame(frame);const [chapter,en,title,lead,type,rows]=slides[at];const cover=type==='case',quote=type==='quote';
 const main=document.querySelector('main');
 main.querySelectorAll('video').forEach(video => video.pause());
-if (quote) { drawStory(); } else if(slides[at][6]==='6.1.1'){
+if (type === 'finale') {
+ disposeFinale=mountFinale(main,title,lead,library);
+} else if (type === 'blank') {
+ main.className='blank-stage';
+ $('copy').innerHTML=rows;
+ $('visual').replaceChildren();
+} else if (quote) { drawStory(); } else if(slides[at][6]==='6.1.1'){
  mountComputerUse(main,rows);
 } else {
 main.className=cover?'cover-stage':type;

@@ -293,3 +293,30 @@ main.computer-stage {display:flex;align-items:flex-end;position:relative;isolati
  object-fit:contain;object-position:right center;background:#101211;
 }
 @media(orientation:portrait){.computer-stage .visual video[src$="212342-left.mp4"]{object-position:center;transform-origin:center}}
+main.blank-stage {display:block}
+@media(prefers-reduced-motion:reduce){.peripheral-cut *{animation-duration:.001ms!important;animation-delay:0s!important}}
+#cut.peripheral-cut{display:block;padding:0;cursor:pointer;pointer-events:auto;animation:none;background:radial-gradient(ellipse at 73% 57%,#383431 0,#202122 30%,#101213 72%)}
+#cut.peripheral-cut:before{background:radial-gradient(#a49f9040 .7px,transparent 1px);background-size:19px 19px;mask-image:radial-gradient(ellipse at 74% 55%,black,transparent 65%)}
+.travel-field{position:absolute;inset:0;width:100%;height:100%}
+.travel-title{position:absolute;left:8vw;top:45%;animation:travel-title .95s 2.15s both}
+#cut.peripheral-cut b{display:block;font-size:clamp(52px,7.5vw,146px);letter-spacing:-.065em;animation:none}
+@keyframes travel-title{from{opacity:0;transform:translateY(16px);clip-path:inset(0 80% 0 0)}to{opacity:1;transform:none;clip-path:inset(0)}}
+@media(orientation:portrait){.travel-title{top:68%}}
+main.finale-stage {display:block;padding:0;overflow:hidden;margin:0 -4.2vw}
+.finale-stage article,.finale-screen {width:100%;height:100%;position:relative;overflow:hidden}
+.finale-stage .visual{display:none}
+
+.finale-screen {isolation:isolate;background:#0a0c0e url("./片尾-定格.jpg") center / cover no-repeat}
+.finale-screen video {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.finale-caption {position:absolute;left:8%;top:50%;max-width:80%;transform:translateY(-40%);opacity:0;visibility:hidden}
+.finale-screen.signed .finale-caption {visibility:visible;opacity:1;transform:translateY(-50%);transition:opacity 1.25s ease,transform 1.5s cubic-bezier(.16,1,.3,1)}
+.finale-caption p {margin:0;color:#d6c9ba;font-size:clamp(18px,1.65vw,30px);letter-spacing:.16em}
+.finale-caption h1 {font-size:clamp(42px,6.4vw,126px);line-height:1.2;letter-spacing:-.065em;margin:.18em 0 .35em}
+.finale-lead {color:#c5c6c3;font-size:clamp(14px,1.25vw,24px)}
+.finale-caption button {margin-top:1.7em}
+.skip-film {position:absolute;right:5%;bottom:5%;padding:10px;color:#e5d9cb;font-size:14px;background:#1115;border-radius:3px}
+@media(orientation:portrait){.finale-screen,.finale-screen video{background-position:65% center;object-position:65% center}.finale-caption{left:7%;top:70%;max-width:90%}.finale-caption h1{font-size:clamp(36px,9vw,64px)}}
+@media(prefers-reduced-motion:reduce){.finale-screen.signed .finale-caption{transition:none}}
+
+.final-orbit{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0}
+.cosmic-field{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none}
