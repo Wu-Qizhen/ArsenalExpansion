@@ -83,12 +83,12 @@ function mountFinale(main, title, lead, openLibrary) {
   handle=requestAnimationFrame(tick);
  }
  disc.onload=()=>{if(ended)drawFinalOrbit(orbit,disc,19,field)};
- disc.src='./演示资源/片尾-星盘.jpg';
+ disc.src='./assets/演示资源/finale-star-disk.jpg';
  const resize=new ResizeObserver(()=>{if(ended)drawFinalOrbit(orbit,disc,19,field)});
  resize.observe(screen);
  skip.onclick=settle;
  if(matchMedia('(prefers-reduced-motion: reduce)').matches){settle()}else{
-  video.src='./演示资源/片尾-折光.mp4';
+  video.src='./assets/演示资源/finale-refraction.mp4';
   video.defaultPlaybackRate=speedCues[0][1];
   video.playbackRate=speedCues[0][1];
   video.play().catch(()=>{video.hidden=true});

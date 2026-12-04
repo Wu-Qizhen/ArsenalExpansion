@@ -19,7 +19,7 @@ function mountMouse(main) {
    const path='M '+x+' '+y+' H '+bend+' L '+(bend+(left?-1:1)*Math.abs(y-row))+' '+row+' H '+end;
    return '<g class="mouse-link" tabindex="0" role="button" aria-pressed="false" aria-label="'+name+'，'+shortcut+'，'+usage+'" style="--delay:'+(.32+i*.18)+'s"><path class="mouse-wire" d="'+path+'" pathLength="1"/><circle class="mouse-ring" cx="'+x+'" cy="'+y+'" r="9"/><circle class="mouse-dot" cx="'+x+'" cy="'+y+'" r="3"/><rect class="mouse-tag" x="'+labelX+'" y="'+(row-39)+'" width="194" height="88" rx="6"/><text x="'+(labelX+14)+'" y="'+(row-17)+'" class="mouse-name">'+name+'</text><text x="'+(labelX+14)+'" y="'+(row+9)+'" class="mouse-binding">'+shortcut+'</text><text x="'+(labelX+14)+'" y="'+(row+33)+'" class="mouse-use">'+usage+'</text></g>';
   }).join('');
-  return '<figure class="mouse-view"><figcaption>'+view.angle+'图</figcaption><svg viewBox="0 0 565 410" aria-label="鼠标'+view.angle+'图与键位"><ellipse class="mouse-orbit" cx="'+(view.x+250)+'" cy="335" rx="122" ry="25"/><image class="mouse-product" href="./演示素材/P7 外设篇/鼠标'+view.angle+'图.png" x="'+view.x+'" y="-36" width="500" height="500"/>'+links+'</svg></figure>';
+  return '<figure class="mouse-view"><figcaption>'+view.angle+'图</figcaption><svg viewBox="0 0 565 410" aria-label="鼠标'+view.angle+'图与键位"><ellipse class="mouse-orbit" cx="'+(view.x+250)+'" cy="335" rx="122" ry="25"/><image class="mouse-product" href="./assets/演示素材/P7 外设篇/鼠标'+view.angle+'图.png" x="'+view.x+'" y="-36" width="500" height="500"/>'+links+'</svg></figure>';
  }
  page.innerHTML='<div class="mouse-head"><small>指尖行程　/　7.2</small><h1>电磁滚轮鼠标</h1></div><div class="mouse-gallery">'+views.map(panel).join('')+'</div>';
  for(const link of page.querySelectorAll('.mouse-link')){

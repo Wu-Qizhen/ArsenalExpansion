@@ -13,7 +13,7 @@ function mountComputerUse(main, rows) {
   film.preload = 'auto';
   film.defaultPlaybackRate = speed;
   film.playbackRate = speed;
-  film.src = './演示素材/P6 AI 篇/ChatGPT/' + file;
+  film.src = './assets/演示素材/P6 AI 篇/ChatGPT/' + file;
   film.setAttribute('aria-hidden', 'true');
   backdrop.append(film);
   return film;
